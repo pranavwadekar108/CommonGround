@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CommonGround — Better Communities. Together.</title>
+    <meta
+      name="description"
+      content="Multi-tenant Community Collaboration and Operations Management platform for residential societies, colleges, neighborhoods, and NGOs."
+    />
+    <meta property="og:title" content="CommonGround — Better Communities. Together." />
+    <meta
+      property="og:description"
+      content="Manage members, issues, tasks, announcements, initiatives, and operational analytics in one centralized workspace."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var key = 'commonground_theme';
+          var stored = localStorage.getItem(key) || 'system';
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = stored === 'dark' || (stored === 'system' && prefersDark);
+          var root = document.documentElement;
+          if (isDark) {
+            root.classList.add('dark');
+            root.style.colorScheme = 'dark';
+          } else {
+            root.classList.remove('dark');
+            root.style.colorScheme = 'light';
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M4 11.5L17.5 3.5V11.2L11.2 14.9V18.8H4V11.5Z' fill='%230B1733'/%3E%3Cpath d='M4 21.2H11.2V25.1L17.5 21.4V29.1L4 37V21.2Z' fill='%230F1F42'/%3E%3Cpath d='M36 3.5L20 12.8V21.4H36V3.5Z' fill='%231D4ED8'/%3E%3Cpath d='M24.2 23.8H33.5L24.2 29.2V23.8Z' fill='%232563EB'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body class="bg-[#F5F7FA] text-[#0F172A] dark:bg-[#0B1220] dark:text-[#F8FAFC] antialiased selection:bg-[#2563EB]/20 selection:text-[#1D4ED8] dark:selection:text-[#93C5FD]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
